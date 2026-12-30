@@ -1,7 +1,7 @@
 terraform {
   backend "azurerm" {
     resource_group_name  = "mate-azure-task-12"
-    storage_account_name = "tfstatedp2026lol"
+    storage_account_name = "yourstorageaccountlol"
     container_name       = "tfstate"
     key                  = "terraform.tfstate"
   }
