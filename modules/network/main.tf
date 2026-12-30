@@ -56,7 +56,7 @@ resource "azurerm_public_ip" "this" {
   name                = var.public_ip_address_name
   resource_group_name = var.resource_group_name
   location            = var.location
-  allocation_method = "Dynamic"
-  sku               = "Basic"
+  allocation_method   = "Dynamic"
+  sku                 = "Basic"
   domain_name_label   = "${var.dns_label}${random_integer.dns.result}"
 }
